@@ -1,0 +1,47 @@
+* { 
+  box-sizing: border-box; 
+}
+body { 
+  font-family: 'Times New Roman', Times, serif, sans-serif; 
+  background: url("/images.jpg") center / cover no-repeat;
+  min-height: 100vh; 
+  margin: 0; 
+  padding: 30px; 
+}
+.app { 
+  max-width: 480px;
+   margin: 0 auto;
+   }
+
+.menu { 
+  display: flex; 
+  gap: 6px; 
+  flex-wrap: wrap; 
+  margin-bottom: 16px; }
+.menu button {
+  padding: 8px 14px;
+  border: 1px solid #888;
+  background: url("/barbara.jpg") center / cover no-repeat; 
+  color: #ffffff;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.panel { 
+  background: url("/ponyashki.jpg") center / cover no-repeat; 
+  padding: 18px; 
+  border-radius: 6px; border: 1px solid #ddd; }
+h3 { 
+  margin-top: 0; 
+}
+
+input, select { display: block; width: 100%; padding: 6px; margin: 6px 0 10px; }
+
+.panel button {
+  padding: 8px 16px;
+   background: url("/barbara.jpg") center / cover no-repeat; 
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
